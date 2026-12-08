@@ -117,7 +117,7 @@ jobs:
         uses: jdx/mise-action@v5
         with:
           cache: true
-          install_args: actionlint github:github/gh-actions-lock
+          install_args: github:kjanat/actionlint github:github/gh-actions-lock
 
       - name: Lint workflows
         run: actionlint
