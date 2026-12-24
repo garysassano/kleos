@@ -52,5 +52,39 @@
     "enabled": true,
     "clientKind": "git",
     "useIgnoreFile": true
-  }
+  },
+  "overrides": [
+    {
+      "includes": ["src/designs/**", "src/kit/**"],
+      "plugins": ["./lint/pure-designs.grit"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedGlobals": {
+              "level": "error",
+              "options": {
+                "deniedGlobals": {
+                  "crypto": "A design's render reads only its arguments.",
+                  "fetch": "A design's render reads only its arguments.",
+                  "performance": "A design's render reads only its arguments.",
+                  "process": "A design's render reads only its arguments."
+                }
+              }
+            },
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["node:*", "node:*/**"],
+                    "message": "A design's render reads only its arguments."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
 }
