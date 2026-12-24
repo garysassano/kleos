@@ -1,0 +1,9 @@
+language js
+
+or { `Math.random()`, `Date.now()`, `new Date()`, `Date()` } as $call where {
+  register_diagnostic(
+    span = $call,
+    message = "A design must render the same SVG every time. Use only the arguments of render: stats.generatedAt is the current date.",
+    severity = "error"
+  )
+}
