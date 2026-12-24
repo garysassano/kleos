@@ -41,13 +41,13 @@
     "prepack": "tsdown"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
-    "@types/node": "26.6.6",
-    "tsdown": "0.23.5",
-    "typescript": "7.0.2",
-    "vitest": "5.1.0"
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "26.6.12",
+    "tsdown": "0.23.11",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
   },
-  "packageManager": "pnpm@12.17.0",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "node": ">=22"
   }
